@@ -1,0 +1,10 @@
+{
+  "type": "spiderman:new_york_city",
+  "generator": {
+    "type": "spiderman:nyc_city",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "minecraft:plains"
+    }
+  }
+}

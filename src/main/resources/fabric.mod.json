@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "spiderman",
+  "version": "${version}",
+  "name": "Spider-Man Mod",
+  "description": "Swing through New York City as Spider-Man!",
+  "authors": ["Player"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/spiderman/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.spiderman.SpidermanMod"],
+    "client": ["com.spiderman.client.SpidermanModClient"]
+  },
+  "mixins": ["spiderman.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

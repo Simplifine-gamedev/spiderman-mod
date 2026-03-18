@@ -1,0 +1,15 @@
+{
+  "item.spiderman.nyc_portal": "NYC Portal Device",
+  "item.spiderman.web_shooter": "Web Shooter",
+  "itemGroup.spiderman.main": "Spider-Man",
+
+  "category.spiderman.controls": "Spider-Man",
+  "key.spiderman.web_shoot": "Shoot Web",
+  "key.spiderman.web_reel": "Reel In Web (Shorten)",
+
+  "biome.spiderman.manhattan": "Manhattan",
+  "biome.spiderman.central_park": "Central Park",
+  "biome.spiderman.financial_district": "Financial District",
+  "biome.spiderman.times_square": "Times Square",
+  "biome.spiderman.theater_district": "Theater District"
+}
